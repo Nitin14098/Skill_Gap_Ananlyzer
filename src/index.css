@@ -165,7 +165,7 @@ button {
 
 .badge-yellow {
   background: var(--warning-light);
-  color: #b45309;
+  color: var(--warning);
 }
 
 /* Animations */
@@ -184,4 +184,10 @@ button {
 }
 .hover-scale:hover {
   transform: scale(1.02);
+}
+
+body.zoom-to-module-start .main-content > .page-container > * {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }

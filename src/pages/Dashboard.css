@@ -8,12 +8,12 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: white;
+  background: var(--surface);
   padding: 2rem;
   border-radius: 16px;
   border: 1px solid var(--border);
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  background-image: linear-gradient(to right, #eff6ff, #ffffff);
+  background-image: linear-gradient(to right, var(--primary-light), var(--surface));
 }
 
 .banner-content h1 {
@@ -31,11 +31,11 @@
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  background-color: white;
+  background-color: var(--surface);
   padding: 1rem 1.5rem;
   border-radius: 12px;
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  border: 1px solid var(--primary-light);
+  border: 1px solid var(--border);
 }
 
 .career-goal-pill span {
@@ -175,18 +175,29 @@
 
 .tag-green {
   background-color: var(--secondary-light);
-  color: #15803d;
-  border-color: #bbf7d0;
+  color: var(--secondary);
+  border-color: var(--secondary);
 }
 
 .tag-yellow {
   background-color: var(--warning-light);
-  color: #b45309;
-  border-color: #fef08a;
+  color: var(--warning);
+  border-color: var(--warning);
 }
 
 .tag-red {
   background-color: var(--danger-light);
-  color: #b91c1c;
-  border-color: #fecaca;
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.clickable-tag {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.clickable-tag:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
 }

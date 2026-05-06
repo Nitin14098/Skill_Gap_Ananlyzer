@@ -6,6 +6,7 @@ import Topbar from './components/Layout/Topbar';
 // Pages
 import Home from './pages/Home';
 import Login from './pages/Login';
+import Onboarding from './pages/Onboarding';
 import Dashboard from './pages/Dashboard';
 import SkillAnalysis from './pages/SkillAnalysis';
 import Learning from './pages/Learning';
@@ -40,6 +41,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/onboarding" element={<Onboarding />} />
         
         <Route path="/app" element={<AppLayout />}>
           <Route path="dashboard" element={<Dashboard />} />
